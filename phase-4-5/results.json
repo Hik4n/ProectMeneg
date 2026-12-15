@@ -1,0 +1,28 @@
+{
+  "counts": [
+    5,
+    6,
+    1
+  ],
+  "hours": [
+    17,
+    39,
+    4
+  ],
+  "model1": {
+    "p80": 4,
+    "median": 3,
+    "mean": 3.438466666666667
+  },
+  "model2": {
+    "p80": 4,
+    "median": 3,
+    "mean": 3.2627
+  },
+  "cpm": 121,
+  "best": "GRPW",
+  "duration": 142,
+  "labor": 195,
+  "reserve": 48.75,
+  "violations": 0
+}
