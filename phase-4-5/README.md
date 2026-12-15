@@ -2,6 +2,8 @@
 
 [Фаза 4](../phase-4/README.md) · [Фаза 5](../phase-5/README.md)
 
+[Общая книга Excel](phase4_5_calculations.xlsx) · [Excel фазы 4](../phase-4/phase4_calculations.xlsx) · [Excel фазы 5](../phase-5/phase5_calculations.xlsx)
+
 Запуск из корня репозитория: `python phase-4-5/calculate.py` (Python 3, стандартная библиотека). Скрипт читает исходные CSV обеих фаз и формирует частоты Монте-Карло, сравнение эвристик, расписание и JSON.
 
 | Показатель | Значение |

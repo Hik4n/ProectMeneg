@@ -1,6 +1,6 @@
 # Фаза 4 · Прогнозирование
 
-[Главная](../README.md) · [Фаза 5](../phase-5/README.md) · [Общие расчёты](../phase-4-5/README.md)
+[Главная](../README.md) · [Фаза 5](../phase-5/README.md) · [Общие расчёты](../phase-4-5/README.md) · [Расчёты Excel](phase4_calculations.xlsx) · [Отчёт](REPORT.md)
 
 ## 1. Исходные данные
 

@@ -29,11 +29,11 @@
 ### Фаза 4 — Прогнозирование
 Две модели Монте-Карло по 120 000 итераций; прогноз P80 выполнения учебной фазы 5 — четыре недели по обеим моделям.
 
-[Описание фазы](phase-4/README.md) · [Расчёты](phase-4/monte_carlo.csv)
+[Описание фазы](phase-4/README.md) · [Расчёты](phase-4/phase4_calculations.xlsx)
 
 ### Фаза 5 — Календарно-ресурсное планирование
 18 работ, 4 специализации, 612 вариантов расписания; лучший срок — 142 продуктивных часа без резерва.
 
-[Описание фазы](phase-5/README.md) · [Расчёты](phase-5/heuristics.csv)
+[Описание фазы](phase-5/README.md) · [Расчёты](phase-5/phase5_calculations.xlsx)
 
-[Общие расчёты фаз 4–5](phase-4-5/README.md) · [Матрица RACI](RACI.md) · [Журнал работ](TASK_TRACKER.md) · [Отчёт фаз 2–3](REPORT_PHASES_2_3.md)
+[Общие расчёты фаз 4–5](phase-4-5/phase4_5_calculations.xlsx) · [Матрица RACI](RACI.md) · [Журнал работ](TASK_TRACKER.md) · [Отчёт фаз 2–3](REPORT_PHASES_2_3.md) · [Отчёт фазы 4](phase-4/REPORT.md) · [Отчёт фазы 5](phase-5/REPORT.md)

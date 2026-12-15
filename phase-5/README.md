@@ -1,6 +1,6 @@
 # Фаза 5 · Календарно-ресурсное планирование
 
-[Главная](../README.md) · [Фаза 4](../phase-4/README.md) · [Общие расчёты](../phase-4-5/README.md)
+[Главная](../README.md) · [Фаза 4](../phase-4/README.md) · [Общие расчёты](../phase-4-5/README.md) · [Расчёты Excel](phase5_calculations.xlsx) · [Отчёт](REPORT.md)
 
 ## 1. Исходные данные
 
